@@ -1,1 +1,16 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-content/uploads/
+
+# Environment & config
+wp-config.php
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 
