@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://scentsation.lk/wp-content/uploads/2023/10/scentsation-logo.png" alt="Scentsation Logo" width="220"/>
+  
 
   # 🏺 Scentsation.lk
   ### *Premium Fragrance E-Commerce Infrastructure*
